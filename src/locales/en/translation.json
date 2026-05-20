@@ -1,0 +1,72 @@
+{
+  "name": "Ayoub Bensadoun",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I am",
+    "role1": "Senior IT Technician",
+    "role2": "Web & Mobile Developer",
+    "description": "Crafting premium, dynamic and scalable web and mobile applications.",
+    "cta": "View My Work"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "Passionate Web & Mobile Developer based in Algeria. With a strong background as a Senior IT Technician, I specialize in building robust and modern solutions.",
+    "exp_val": "3",
+    "exp_lbl": "Years Experience",
+    "proj_val": "+15",
+    "proj_lbl": "Projects Completed"
+  },
+  "skills": {
+    "title": "My Skills"
+  },
+  "projects": {
+    "title": "Flagship Projects",
+    "project1": {
+      "title": "Système de gestion du courrier au sein du CNCP",
+      "description": "Advanced mail tracking and CCP dossier management system designed for the CNCP of Algérie Poste.",
+      "tech": "HTML, Tailwind CSS, JavaScript, Laravel (Jetstream Livewire), MySQL"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "service1": {
+      "title": "Web Development",
+      "desc": "Responsive and fast web applications."
+    },
+    "service2": {
+      "title": "Mobile Apps",
+      "desc": "Cross-platform mobile apps using Flutter."
+    },
+    "service3": {
+      "title": "Backend Systems",
+      "desc": "Robust APIs and server architecture."
+    },
+    "service4": {
+      "title": "UI/UX Implementation",
+      "desc": "Pixel-perfect and animated interfaces."
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "location": "Location",
+    "country": "Algeria",
+    "send": "Send Message",
+    "success": "Message Ready!",
+    "success_sub": "We tried to open your email client. If it didn't open, use one of the quick options below:",
+    "copy_email": "Copy Email Address",
+    "copied": "Copied!",
+    "open_gmail": "Send with Gmail Web",
+    "open_outlook": "Send with Outlook Web",
+    "go_back": "Back to Form"
+  }
+}

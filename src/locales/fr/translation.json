@@ -1,0 +1,72 @@
+{
+  "name": "Ayoub Bensadoun",
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis",
+    "role1": "Technicien Supérieur en Informatique",
+    "role2": "Développeur Web & Mobile",
+    "description": "Je crée des applications web et mobiles premium, dynamiques et évolutives.",
+    "cta": "Voir mon portfolio"
+  },
+  "about": {
+    "title": "À Propos de Moi",
+    "description": "Développeur Web & Mobile passionné basé en Algérie. Avec une solide formation de Technicien Supérieur en Informatique, je me spécialise dans la création de solutions robustes et modernes.",
+    "exp_val": "3",
+    "exp_lbl": "Ans d'Expérience",
+    "proj_val": "+15",
+    "proj_lbl": "Projets Réalisés"
+  },
+  "skills": {
+    "title": "Mes Compétences"
+  },
+  "projects": {
+    "title": "Projets Phares",
+    "project1": {
+      "title": "Système de gestion du courrier au sein du CNCP",
+      "description": "Système avancé de suivi du courrier et de gestion des dossiers CCP conçu pour la CNCP d'Algérie Poste.",
+      "tech": "HTML, Tailwind CSS, JavaScript, Laravel (Jetstream Livewire), MySQL"
+    }
+  },
+  "services": {
+    "title": "Mes Services",
+    "service1": {
+      "title": "Développement Web",
+      "desc": "Applications web rapides et réactives."
+    },
+    "service2": {
+      "title": "Applications Mobiles",
+      "desc": "Applications mobiles multiplateformes avec Flutter."
+    },
+    "service3": {
+      "title": "Systèmes Backend",
+      "desc": "APIs robustes et architecture serveur solide."
+    },
+    "service4": {
+      "title": "Intégration UI/UX",
+      "desc": "Interfaces animées et fidèles au pixel près."
+    }
+  },
+  "contact": {
+    "title": "Contactez-moi",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "location": "Localisation",
+    "country": "Algérie",
+    "send": "Envoyer",
+    "success": "Message Prêt !",
+    "success_sub": "Nous avons tenté d'ouvrir votre messagerie. Si elle ne s'est pas ouverte, utilisez les options rapides ci-dessous :",
+    "copy_email": "Copier l'adresse email",
+    "copied": "Copié !",
+    "open_gmail": "Envoyer via Gmail Web",
+    "open_outlook": "Envoyer via Outlook Web",
+    "go_back": "Retour au formulaire"
+  }
+}
